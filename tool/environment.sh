@@ -26,10 +26,13 @@ export TensorRT_Lib=/lib/aarch64-linux-gnu/
 export TensorRT_Inc=/usr/include/aarch64-linux-gnu/
 export TensorRT_Bin=/usr/src/tensorrt/bin/
 
-export CUDA_Lib=/usr/local/cuda-11.4/targets/aarch64-linux/lib/
-export CUDA_Inc=/usr/local/cuda-11.4/targets/aarch64-linux/include/
-export CUDA_Bin=/usr/local/cuda-11.4/bin/
-export CUDA_HOME=/usr/local/cuda-11.4/
+export CC=/usr/bin/gcc-10
+export CXX=/usr/bin/g++-10
+
+export CUDA_Lib=/usr/local/cuda/targets/aarch64-linux/lib/
+export CUDA_Inc=/usr/local/cuda/targets/aarch64-linux/include/
+export CUDA_Bin=/usr/local/cuda/bin/
+export CUDA_HOME=/usr/local/cuda/
 
 export CUDNN_Lib=/lib/aarch64-linux-gnu/
 
