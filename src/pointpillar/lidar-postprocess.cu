@@ -386,6 +386,10 @@ cudaError_t nms_launch(unsigned int boxes_num,
                uint64_t* mask,
                cudaStream_t stream)
 {
+    if (boxes_num == 0) {
+       return cudaSuccess;
+    }
+
     int col_blocks = DIVUP(boxes_num, NMS_THREADS_PER_BLOCK);
 
     dim3 blocks(col_blocks, col_blocks);
